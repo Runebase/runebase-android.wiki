@@ -4,4 +4,4 @@ Requested permissions:
 * External storage to be able to keep wallet backups and restore from backups. No other file types are accessed.
 * Full network access enables the app to connect to the Bitcoin network and fetch auxillary data like exchange rates.
 
-Bitcoin is decentralized. There is no server that would hold any of your private data.
+Runebase is decentralized. There is no server that would hold any of your private data.
